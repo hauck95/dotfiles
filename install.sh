@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-DOTFILES_REPO="https://github.com/YOUR_USERNAME/dotfiles.git"
+DOTFILES_REPO="https://github.com/hauck95/dotfiles.git"
 DOTFILES_DIR="$(mktemp -d)"
 
 # Clone dotfiles
