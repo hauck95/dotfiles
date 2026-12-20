@@ -1,0 +1,7 @@
+[shell]
+polkit_agent = true
+
+[wallpaper]
+enabled = true
+directory = "/home/mikho/Documents/pics"
+fill_mode = "fill"

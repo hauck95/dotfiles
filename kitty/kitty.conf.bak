@@ -1,0 +1,15 @@
+# BEGIN_KITTY_THEME
+# 1984 Orwellian
+include current-theme.conf
+# END_KITTY_THEME
+
+# BEGIN_KITTY_FONTS
+font_family      family="GohuFont 11 Nerd Font"
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+font_size        18.2
+# END_KITTY_FONTS
+
+background_opacity 0.7
+background_blur 1
