@@ -1,7 +1,4 @@
 #!/usr/bin/env bash
-# run this: 
-# curl -fsSL https://raw.githubusercontent.com/hauck95/dotfiles/main/install.sh | bash
-# and you have what this git repo has on your szamito
 
 set -euo pipefail
 
