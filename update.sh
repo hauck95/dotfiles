@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
 
+#this script is for updating the folders with what i have
+#locally
+
 rsync -av --exclude='.git' ~/.config/nvim .
 rsync -av --exclude='.git' ~/.config/kitty .
 rsync -av --exclude='.git' ~/.config/fish .
